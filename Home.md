@@ -1,6 +1,6 @@
 # **UNIPU eInstrukcije**
 
-## **1. Informacije o projektu - sažetak**
+# **1. Informacije o projektu - sažetak**
 
 Instrukcije i pomaganje s učenjem među studentima nisu novost na fakultetima. Ova aplikacija ima za cilj ujediniti sve studente koji traže/nude instrukcije iz određenih kolegija na jednome mjestu.
 
