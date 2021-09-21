@@ -6,11 +6,10 @@ Instrukcije i pomaganje s učenjem među studentima nisu novost na fakultetima. 
 
 # **2. Uvod**
 
-## **2.1. Opis aplikacijske domene**
 
 Ovaj projekt bavi se izradom aplikacije koja bi studentima pomogla u rješavanju obaveza na fakultetu, odnosno pronalasku dogovarajućih osoba za dodatne sate poduke iz pojedinih kolegija. Isto tako, pomaže studentima koji žele doatno zaraditi koristeći svoje znanje da se lako oglase na mjestu gdje su svi zbog jednog cilja - instrukcija. Uzor aplikacije su razne aplikacije za dijeljenje usluga ili pomaganje poput BlaBlaCara - koje imaju jednostavan koncept, ali im je prednost što se ne moraju koristiti glomazni servisi koji uopće nisu specifični za tu svrhu poput facebooka ili njuškala za oglašavanje.
 
 
-## **2.2. Tehnologije i oprema korištene za realizaciju projekta**
+## **3. Tehnologije i oprema korištene za realizaciju projekta**
 
 Android Studio kao IDE, Google Dart/Flutter, Firebase, Figma
